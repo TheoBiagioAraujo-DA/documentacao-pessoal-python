@@ -1,0 +1,5 @@
+1- como abrir um arquivo excel: df = pd.read_excel('caminho arquivo') 
+2- como remover emojis: emoji.replace_emoji("meu texto", replace='')
+3- como pegar os dados de uma coluna excel: lista_nomes = df['Nome'].tolist()
+4- como adicionar um item em uma lista: nomes_sem_emojis.append(nome_limpo)
+5- como salvar um excel novo: df.to_excel('novo nome do arquivo', index=False)
